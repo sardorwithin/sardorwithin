@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 Hi there, I'm Sardor. <br>Computing & Financial Mathematics and Statistics @ The University of Sydney<br><br>About Me<br>I'm a double-major student at The University of Sydney, combining Computing with Financial Mathematics & Statistics. I enjoy building fast, reliable software and applying quantitative methods, statistical modeling, and machine learning to solve problems and ship cool projects).
 
 
